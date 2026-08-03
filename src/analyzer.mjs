@@ -43,7 +43,7 @@ function buildPrompt(sources, userText) {
 }
 
 export async function analyzeWithCodex(sources, userText, config) {
-  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'daily-news-'));
+  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'ai-education-news-'));
   const output = path.join(tmpDir, 'result.json');
   const args = [
     'exec', '--ephemeral', '--skip-git-repo-check', '--sandbox', 'read-only',
