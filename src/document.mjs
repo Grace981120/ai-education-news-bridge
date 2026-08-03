@@ -132,7 +132,7 @@ export function toBodyXml(analysis, { senderId, receivedAt }) {
     shared.authority,
     shared.sources,
     '<hr/>',
-    '<p><span text-color="gray">本页由 Daily News Bridge 自动生成。外部页面可能发生变化；涉及决策时请回看原始来源。</span></p>'
+    '<p><span text-color="gray">本页由 AI Education News Bridge 自动生成。外部页面可能发生变化；涉及决策时请回看原始来源。</span></p>'
   ].filter(Boolean).join('\n');
 }
 

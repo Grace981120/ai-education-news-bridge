@@ -257,7 +257,7 @@ async function processEvent(event, { force = false } = {}) {
 }
 
 consumeMessages({
-  onReady: () => console.log(`Daily News Bridge 已连接。归档根目录：${config.wikiUrl}`),
+  onReady: () => console.log(`AI Education News Bridge 已连接。归档根目录：${config.wikiUrl}`),
   onEvent: (event) => { queue = queue.then(() => processEvent(event)).catch(console.error); },
   onError: (error) => console.error(error)
 });
