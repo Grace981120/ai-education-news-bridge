@@ -1,0 +1,17 @@
+{
+  "name": "feishu-daily-news-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node src/setup.mjs",
+    "migrate:taxonomy": "node scripts/migrate-taxonomy.mjs",
+    "start": "node src/index.mjs",
+    "service:install": "node scripts/install-launch-agent.mjs",
+    "check": "node --check src/index.mjs && node --check src/analyzer.mjs && node --check src/research.mjs && node --check src/lark.mjs && node --check src/document.mjs && node --check src/card.mjs && node --check scripts/migrate-taxonomy.mjs && PYTHONPYCACHEPREFIX=.data/pycache python3 -m py_compile scripts/render_card.py scripts/extract_pdf.py",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
