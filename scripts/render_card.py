@@ -160,7 +160,7 @@ def main():
     draw.polygon(star_points(892, 1128, 30, 12), fill=primary)
     draw.text((92, 1110), "一眼看懂 · 抓住重点", font=font(35, True), fill=ink)
     draw.line((92, 1171, 540, 1171), fill=primary, width=7)
-    draw.text((92, 1200), "DAILY NEWS BRIDGE", font=micro, fill=primary)
+    draw.text((92, 1200), "AI EDUCATION NEWS BRIDGE", font=micro, fill=primary)
     draw.text((802, 1200), f"{category_text} / {CATEGORY_NO.get(category_text, '02')}", font=micro, fill=muted)
     image.save(out, "PNG", optimize=True)
 

@@ -6,6 +6,14 @@ AI Education News Bridge 是一个基于飞书长连接的 AI 教育资讯研究
 
 它不只是“链接摘要器”：核心目标是降低资讯噪音、保留证据链，并把零散信息转化为能够支持产品判断、竞品研究和行业洞察的长期知识资产。
 
+## 效果预览
+
+<p align="center">
+  <img src="docs/assets/knowledge-card-preview.png" alt="AI Education News Bridge 知识卡片预览" width="420" />
+</p>
+
+<p align="center">从来源核验、产品分析到知识卡片与连续追问，一条消息完成研究闭环。</p>
+
 ## 产品价值
 
 | 常见问题 | Bridge 提供的价值 |
